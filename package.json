@@ -1,5 +1,5 @@
 {
-  "name": "@xiaohui-wang/mcpadvisor",
+  "name": "@iflow-mcp/mcpadvisor",
   "version": "1.0.5",
   "description": "MCP Advisor & Installation - Find the right MCP server for your needs",
   "main": "build/index.js",
